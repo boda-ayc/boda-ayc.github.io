@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Panel · Boda Anass &amp; Chaimaa</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#2a0710;color:#e8c98a;font-family:Georgia,serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+p{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;margin:0;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<p id="no" hidden>Este enlace no es válido.</p>
+<script>
+var k = location.hash.slice(1);
+if (!k) { document.getElementById('no').hidden = false; }
+else {
+  var f = document.createElement('iframe');
+  f.title = 'Panel de confirmaciones';
+  f.src = 'https://script.google.com/macros/s/AKfycbzSZySsOh7wlRpU5LAtQmGJTHsBYuqaT_7rElj3-n418p1puyJu8trf8OLK1sy4D0Thuw/exec?a=panel&k=' + encodeURIComponent(k);
+  document.body.appendChild(f);
+}
+</script>
+</body>
+</html>
